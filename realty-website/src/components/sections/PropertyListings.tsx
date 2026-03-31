@@ -151,7 +151,7 @@ export default function PropertyListings() {
     : properties.filter(p => p.type.toLowerCase() === activeFilter.toLowerCase());
 
   return (
-    <section id="properties" className="py-24 bg-gradient-to-b from-gray-50 via-white to-gray-50">
+    <section id="properties" className="py-24 bg-linear-to-b from-gray-50 via-white to-gray-50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header with animations */}
         <motion.div
@@ -166,14 +166,14 @@ export default function PropertyListings() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200 shadow-sm"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200 shadow-sm"
           >
             <Grid className="w-4 h-4" />
             Featured Properties
           </motion.div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
             Explore Our Latest
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 bg-[length:200%_auto] animate-gradient"> Listings</span>
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 via-orange-600 to-amber-600 bg-size-[200%_auto] animate-gradient"> Listings</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Discover handpicked properties that match your lifestyle. From modern apartments to luxury villas, find your perfect home.
@@ -200,7 +200,7 @@ export default function PropertyListings() {
               whileTap={{ scale: 0.95 }}
               className={`px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 ${
                 activeFilter === filter
-                  ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-lg shadow-amber-500/30'
+                  ? 'bg-linear-to-r from-amber-500 to-orange-500 text-white shadow-lg shadow-amber-500/30'
                   : 'bg-white text-gray-700 hover:bg-gray-100 border border-gray-200'
               }`}
             >
@@ -245,11 +245,11 @@ export default function PropertyListings() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="group relative inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-2xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all duration-300 overflow-hidden"
+            className="group relative inline-flex items-center gap-3 px-10 py-5 bg-linear-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-2xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all duration-300 overflow-hidden"
           >
             {/* Shimmer effect */}
             <motion.div
-              className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
+              className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent"
               initial={{ x: '-100%' }}
               whileHover={{ x: '100%' }}
               transition={{ duration: 0.7 }}

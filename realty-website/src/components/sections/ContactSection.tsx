@@ -55,11 +55,11 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="py-24 bg-gradient-to-b from-white via-gray-50 to-white relative overflow-hidden">
+    <section className="py-24 bg-linear-to-b from-white via-gray-50 to-white relative overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-1/4 -right-40 w-96 h-96 bg-gradient-to-br from-amber-100 to-orange-100 rounded-full blur-3xl opacity-40"
+          className="absolute top-1/4 -right-40 w-96 h-96 bg-linear-to-br from-amber-100 to-orange-100 rounded-full blur-3xl opacity-40"
           animate={{
             scale: [1, 1.3, 1],
             x: [0, 50, 0],
@@ -67,7 +67,7 @@ export default function ContactSection() {
           transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
-          className="absolute bottom-1/4 -left-40 w-96 h-96 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-full blur-3xl opacity-40"
+          className="absolute bottom-1/4 -left-40 w-96 h-96 bg-linear-to-br from-blue-100 to-cyan-100 rounded-full blur-3xl opacity-40"
           animate={{
             scale: [1.3, 1, 1.3],
             x: [0, -50, 0],
@@ -90,14 +90,14 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200"
           >
             <MessageCircle className="w-4 h-4" />
             Contact Us
           </motion.div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
             Get In
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 bg-[length:200%_auto]"> Touch</span>
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 via-orange-600 to-amber-600 bg-size-[200%_auto]"> Touch</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Have questions? We're here to help. Reach out to us and our team will get back to you shortly.
@@ -124,11 +124,11 @@ export default function ContactSection() {
                 className="group p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-amber-500/10 transition-all duration-500 border border-gray-100 overflow-hidden relative"
               >
                 {/* Gradient background on hover */}
-                <div className={`absolute inset-0 bg-gradient-to-br ${item.bgGradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
+                <div className={`absolute inset-0 bg-linear-to-br ${item.bgGradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
                 
                 <div className="relative flex items-center gap-5">
                   <motion.div 
-                    className={`w-16 h-16 bg-gradient-to-br ${item.color} rounded-2xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg`}
+                    className={`w-16 h-16 bg-linear-to-br ${item.color} rounded-2xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg`}
                     whileHover={{ boxShadow: '0 20px 40px rgba(245, 158, 11, 0.3)' }}
                   >
                     <item.icon className="w-7 h-7 text-white" />
@@ -139,7 +139,7 @@ export default function ContactSection() {
                     <p className="text-gray-500 text-sm font-medium">{item.subcontent}</p>
                   </div>
                   <motion.div
-                    className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-x-4 group-hover:translate-x-0 transition-all duration-300"
+                    className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-linear-to-br from-amber-500 to-orange-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-x-4 group-hover:translate-x-0 transition-all duration-300"
                   >
                     <Send className="w-5 h-5 text-white" />
                   </motion.div>
@@ -154,7 +154,7 @@ export default function ContactSection() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
               whileHover={{ scale: 1.02 }}
-              className="relative h-72 bg-gradient-to-br from-amber-100 via-orange-100 to-amber-100 rounded-3xl overflow-hidden shadow-xl group"
+              className="relative h-72 bg-linear-to-br from-amber-100 via-orange-100 to-amber-100 rounded-3xl overflow-hidden shadow-xl group"
             >
               {/* Animated map pattern */}
               <svg className="absolute inset-0 w-full h-full opacity-20" viewBox="0 0 400 300">
@@ -323,7 +323,7 @@ export default function ContactSection() {
                 viewport={{ once: true }}
                 whileHover={!isSubmitting && !isSubmitted ? { scale: 1.02 } : {}}
                 whileTap={!isSubmitting && !isSubmitted ? { scale: 0.98 } : {}}
-                className="w-full flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all duration-300 relative overflow-hidden disabled:opacity-80"
+                className="w-full flex items-center justify-center gap-3 px-8 py-4 bg-linear-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all duration-300 relative overflow-hidden disabled:opacity-80"
               >
                 <AnimatePresence mode="wait">
                   {isSubmitting ? (
@@ -368,7 +368,7 @@ export default function ContactSection() {
                       className="flex items-center gap-3"
                     >
                       <motion.div
-                        className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
+                        className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent"
                         initial={{ x: '-100%' }}
                         whileHover={{ x: '100%' }}
                         transition={{ duration: 0.7 }}

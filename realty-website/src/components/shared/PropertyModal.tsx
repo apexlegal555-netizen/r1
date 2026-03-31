@@ -118,7 +118,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
 
                 {/* Badge */}
                 {property.badge && (
-                  <div className="absolute top-4 left-4 px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-sm font-bold rounded-full shadow-lg">
+                  <div className="absolute top-4 left-4 px-4 py-2 bg-linear-to-r from-amber-500 to-orange-500 text-white text-sm font-bold rounded-full shadow-lg">
                     {property.badge}
                   </div>
                 )}
@@ -155,7 +155,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                     </div>
                   </div>
                   <div className="text-left md:text-right">
-                    <div className="text-3xl md:text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-600">
+                    <div className="text-3xl md:text-4xl font-black text-transparent bg-clip-text bg-linear-to-r from-amber-600 to-orange-600">
                       {property.price}
                     </div>
                     <div className="text-gray-500 text-sm font-medium">
@@ -168,7 +168,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                 <div className="grid grid-cols-3 gap-4 mb-8">
                   <motion.div
                     whileHover={{ scale: 1.05 }}
-                    className="flex flex-col items-center p-4 bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl"
+                    className="flex flex-col items-center p-4 bg-linear-to-br from-amber-50 to-orange-50 rounded-2xl"
                   >
                     <Bed className="w-6 h-6 text-amber-600 mb-2" />
                     <span className="text-2xl font-bold text-gray-900">{property.beds}</span>
@@ -176,7 +176,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                   </motion.div>
                   <motion.div
                     whileHover={{ scale: 1.05 }}
-                    className="flex flex-col items-center p-4 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl"
+                    className="flex flex-col items-center p-4 bg-linear-to-br from-blue-50 to-cyan-50 rounded-2xl"
                   >
                     <Bath className="w-6 h-6 text-blue-600 mb-2" />
                     <span className="text-2xl font-bold text-gray-900">{property.baths}</span>
@@ -184,7 +184,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                   </motion.div>
                   <motion.div
                     whileHover={{ scale: 1.05 }}
-                    className="flex flex-col items-center p-4 bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl"
+                    className="flex flex-col items-center p-4 bg-linear-to-br from-green-50 to-emerald-50 rounded-2xl"
                   >
                     <Square className="w-6 h-6 text-green-600 mb-2" />
                     <span className="text-2xl font-bold text-gray-900">{property.sqft.toLocaleString()}</span>
@@ -201,7 +201,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                 {/* Details Grid */}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
                   <div className="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
-                    <div className="w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-lg flex items-center justify-center">
+                    <div className="w-10 h-10 bg-linear-to-br from-amber-500 to-orange-500 rounded-lg flex items-center justify-center">
                       <Home className="w-5 h-5 text-white" />
                     </div>
                     <div>
@@ -210,7 +210,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
-                    <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
+                    <div className="w-10 h-10 bg-linear-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
                       <Calendar className="w-5 h-5 text-white" />
                     </div>
                     <div>
@@ -219,7 +219,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
-                    <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-500 rounded-lg flex items-center justify-center">
+                    <div className="w-10 h-10 bg-linear-to-br from-green-500 to-emerald-500 rounded-lg flex items-center justify-center">
                       <DollarSign className="w-5 h-5 text-white" />
                     </div>
                     <div>
@@ -228,7 +228,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
-                    <div className="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
+                    <div className="w-10 h-10 bg-linear-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
                       <CheckCircle className="w-5 h-5 text-white" />
                     </div>
                     <div>
@@ -250,7 +250,7 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                         transition={{ delay: index * 0.05 }}
                         className="flex items-center gap-2"
                       >
-                        <div className="w-5 h-5 bg-gradient-to-br from-amber-500 to-orange-500 rounded-full flex items-center justify-center">
+                        <div className="w-5 h-5 bg-linear-to-br from-amber-500 to-orange-500 rounded-full flex items-center justify-center">
                           <CheckCircle className="w-3 h-3 text-white" />
                         </div>
                         <span className="text-gray-700 font-medium">{feature}</span>
@@ -264,14 +264,14 @@ export default function PropertyModal({ property, isOpen, onClose }: PropertyMod
                   <motion.button
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    className="flex-1 px-8 py-4 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all"
+                    className="flex-1 px-8 py-4 bg-linear-to-r from-amber-500 to-orange-500 text-white rounded-xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all"
                   >
                     Schedule a Tour
                   </motion.button>
                   <motion.button
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    className="flex-1 px-8 py-4 bg-gradient-to-r from-gray-900 to-gray-800 text-white rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all"
+                    className="flex-1 px-8 py-4 bg-linear-to-r from-gray-900 to-gray-800 text-white rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all"
                   >
                     Contact Agent
                   </motion.button>

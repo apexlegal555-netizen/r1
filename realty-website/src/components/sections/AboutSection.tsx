@@ -21,7 +21,7 @@ export default function AboutSection() {
   const y2 = useTransform(scrollYProgress, [0, 1], [0, 50]);
 
   return (
-    <section ref={containerRef} className="py-24 bg-gradient-to-b from-gray-50 via-white to-gray-50 overflow-hidden">
+    <section ref={containerRef} className="py-24 bg-linear-to-b from-gray-50 via-white to-gray-50 overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Image Grid with parallax effects */}
@@ -46,7 +46,7 @@ export default function AboutSection() {
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </motion.div>
                 <motion.div
                   style={{ y: y2 }}
@@ -60,7 +60,7 @@ export default function AboutSection() {
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </motion.div>
               </div>
               <div className="space-y-4 pt-8">
@@ -76,7 +76,7 @@ export default function AboutSection() {
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </motion.div>
                 <motion.div
                   style={{ y: y1 }}
@@ -101,7 +101,7 @@ export default function AboutSection() {
                   >
                     <div className="flex items-center gap-3">
                       <motion.div 
-                        className="w-14 h-14 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg"
+                        className="w-14 h-14 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg"
                         whileHover={{ rotate: 360 }}
                         transition={{ duration: 0.5 }}
                       >
@@ -119,12 +119,12 @@ export default function AboutSection() {
 
             {/* Decorative elements with rotation animation */}
             <motion.div
-              className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl -z-10 shadow-xl"
+              className="absolute -top-6 -left-6 w-24 h-24 bg-linear-to-br from-amber-400 to-orange-500 rounded-2xl -z-10 shadow-xl"
               animate={{ rotate: 360 }}
               transition={{ duration: 30, repeat: Infinity, ease: 'linear' }}
             />
             <motion.div
-              className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-full -z-10 shadow-xl"
+              className="absolute -bottom-6 -right-6 w-32 h-32 bg-linear-to-br from-blue-400 to-cyan-500 rounded-full -z-10 shadow-xl"
               animate={{ scale: [1, 1.2, 1], rotate: [0, 180, 360] }}
               transition={{ duration: 5, repeat: Infinity }}
             />
@@ -135,7 +135,7 @@ export default function AboutSection() {
               whileInView={{ scale: 1, opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.8, type: 'spring' }}
-              className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-amber-500 to-orange-500 rounded-2xl flex items-center justify-center shadow-xl z-20"
+              className="absolute -top-4 -right-4 w-20 h-20 bg-linear-to-br from-amber-500 to-orange-500 rounded-2xl flex items-center justify-center shadow-xl z-20"
               whileHover={{ scale: 1.1, rotate: 10 }}
             >
               <div className="text-center">
@@ -158,7 +158,7 @@ export default function AboutSection() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
-                className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold border border-amber-200"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold border border-amber-200"
               >
                 <Award className="w-4 h-4" />
                 About Us
@@ -168,7 +168,7 @@ export default function AboutSection() {
 
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
               We Help You Find The
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 bg-[length:200%_auto]"> Perfect Home</span>
+              <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 via-orange-600 to-amber-600 bg-size-[200%_auto]"> Perfect Home</span>
             </h2>
             
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
@@ -184,10 +184,10 @@ export default function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="mb-8 p-5 bg-gradient-to-r from-amber-50 to-orange-50 rounded-2xl border border-amber-200"
+              className="mb-8 p-5 bg-linear-to-r from-amber-50 to-orange-50 rounded-2xl border border-amber-200"
             >
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shrink-0">
                   <Users className="w-6 h-6 text-white" />
                 </div>
                 <div>
@@ -213,13 +213,13 @@ export default function AboutSection() {
                   className="flex items-center gap-4 p-5 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 group cursor-pointer"
                 >
                   <motion.div 
-                    className="w-14 h-14 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center group-hover:rotate-12 transition-transform"
+                    className="w-14 h-14 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center group-hover:rotate-12 transition-transform"
                     whileHover={{ scale: 1.1 }}
                   >
                     <achievement.icon className="w-7 h-7 text-white" />
                   </motion.div>
                   <div>
-                    <div className="text-2xl font-black text-gray-900 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-600 group-hover:to-orange-600 transition-all">
+                    <div className="text-2xl font-black text-gray-900 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-linear-to-r group-hover:from-amber-600 group-hover:to-orange-600 transition-all">
                       {achievement.number}
                     </div>
                     <div className="text-sm text-gray-600 font-semibold">{achievement.label}</div>
@@ -232,10 +232,10 @@ export default function AboutSection() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="group relative inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-2xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all duration-300 overflow-hidden"
+              className="group relative inline-flex items-center gap-3 px-8 py-4 bg-linear-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-2xl font-bold text-lg shadow-xl shadow-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/40 transition-all duration-300 overflow-hidden"
             >
               <motion.div
-                className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
+                className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent"
                 initial={{ x: '-100%' }}
                 whileHover={{ x: '100%' }}
                 transition={{ duration: 0.7 }}

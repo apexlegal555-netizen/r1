@@ -61,7 +61,7 @@ export default function FeaturesSection() {
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute -top-40 -right-40 w-96 h-96 bg-gradient-to-br from-amber-100 to-orange-100 rounded-full blur-3xl opacity-50 gpu-accelerated"
+          className="absolute -top-40 -right-40 w-96 h-96 bg-linear-to-br from-amber-100 to-orange-100 rounded-full blur-3xl opacity-50 gpu-accelerated"
           animate={{
             scale: [1, 1.2, 1],
             x: [0, 50, 0],
@@ -70,7 +70,7 @@ export default function FeaturesSection() {
           transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
-          className="absolute -bottom-40 -left-40 w-96 h-96 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-full blur-3xl opacity-50 gpu-accelerated"
+          className="absolute -bottom-40 -left-40 w-96 h-96 bg-linear-to-br from-blue-100 to-cyan-100 rounded-full blur-3xl opacity-50 gpu-accelerated"
           animate={{
             scale: [1.2, 1, 1.2],
             x: [0, -50, 0],
@@ -94,14 +94,14 @@ export default function FeaturesSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200"
           >
             <Zap className="w-4 h-4" />
             Why Choose Us
           </motion.div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
             The Best Real Estate
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 bg-[length:200%_auto]"> Services</span>
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 via-orange-600 to-amber-600 bg-size-[200%_auto]"> Services</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
             We provide comprehensive real estate services tailored to meet your unique needs. Experience excellence in every interaction.
@@ -118,20 +118,20 @@ export default function FeaturesSection() {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               whileHover={{ y: -12, scale: 1.03 }}
-              className="group relative p-8 bg-gradient-to-br from-gray-50 to-white rounded-3xl shadow-lg hover:shadow-2xl hover:shadow-amber-500/10 transition-all duration-500 border border-gray-100 overflow-hidden gpu-accelerated"
+              className="group relative p-8 bg-linear-to-br from-gray-50 to-white rounded-3xl shadow-lg hover:shadow-2xl hover:shadow-amber-500/10 transition-all duration-500 border border-gray-100 overflow-hidden gpu-accelerated"
             >
               {/* Gradient background on hover */}
-              <div className={`absolute inset-0 bg-gradient-to-br ${feature.bgGradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
+              <div className={`absolute inset-0 bg-linear-to-br ${feature.bgGradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
               
               {/* Icon with animated container */}
               <motion.div
-                className={`relative w-16 h-16 bg-gradient-to-br ${feature.color} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg`}
+                className={`relative w-16 h-16 bg-linear-to-br ${feature.color} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg`}
                 whileHover={{ boxShadow: '0 20px 40px rgba(245, 158, 11, 0.3)' }}
               >
                 <feature.icon className="w-8 h-8 text-white" />
                 {/* Shine effect */}
                 <motion.div
-                  className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/30 to-transparent rounded-2xl"
+                  className="absolute inset-0 bg-linear-to-tr from-transparent via-white/30 to-transparent rounded-2xl"
                   initial={{ x: '-100%' }}
                   whileHover={{ x: '100%' }}
                   transition={{ duration: 0.5 }}
@@ -139,7 +139,7 @@ export default function FeaturesSection() {
               </motion.div>
 
               {/* Content */}
-              <h3 className="relative text-xl font-bold text-gray-900 mb-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-600 group-hover:to-orange-600 transition-all duration-300">
+              <h3 className="relative text-xl font-bold text-gray-900 mb-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-linear-to-r from-amber-600 group-hover:to-orange-600 transition-all duration-300">
                 {feature.title}
               </h3>
               <p className="relative text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors">
@@ -147,11 +147,11 @@ export default function FeaturesSection() {
               </p>
 
               {/* Decorative corner accent */}
-              <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-amber-500/10 to-orange-500/10 rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute top-0 right-0 w-20 h-20 bg-linear-to-br from-amber-500/10 to-orange-500/10 rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               
               {/* Arrow indicator */}
               <motion.div
-                className="absolute bottom-6 right-6 w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300"
+                className="absolute bottom-6 right-6 w-10 h-10 bg-linear-to-br from-amber-500 to-orange-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300"
               >
                 <TrendingUp className="w-5 h-5 text-white" />
               </motion.div>
@@ -165,7 +165,7 @@ export default function FeaturesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="relative bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 rounded-3xl p-8 md:p-12 overflow-hidden"
+          className="relative bg-linear-to-r from-amber-500 via-orange-500 to-amber-500 rounded-3xl p-8 md:p-12 overflow-hidden"
         >
           {/* Animated background pattern */}
           <motion.div

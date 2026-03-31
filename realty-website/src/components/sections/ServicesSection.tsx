@@ -29,16 +29,16 @@ const services = [
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="py-24 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
+    <section id="services" className="py-24 bg-linear-to-b from-gray-50 to-white relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-br from-amber-200/30 to-orange-200/30 rounded-full blur-3xl"
+          className="absolute top-20 left-10 w-72 h-72 bg-linear-to-br from-amber-200/30 to-orange-200/30 rounded-full blur-3xl"
           animate={{ scale: [1, 1.2, 1], x: [0, 30, 0] }}
           transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
-          className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-br from-blue-200/30 to-cyan-200/30 rounded-full blur-3xl"
+          className="absolute bottom-20 right-10 w-96 h-96 bg-linear-to-br from-blue-200/30 to-cyan-200/30 rounded-full blur-3xl"
           animate={{ scale: [1.2, 1, 1.2], x: [0, -30, 0] }}
           transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
         />
@@ -58,14 +58,14 @@ export default function ServicesSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6"
           >
             <Building2 className="w-4 h-4" />
             Our Services
           </motion.div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
             Support Beyond
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600">
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 via-orange-600 to-amber-600">
               {' '}Buying & Selling
             </span>
           </h2>
@@ -89,13 +89,13 @@ export default function ServicesSection() {
               <div className="relative bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 overflow-hidden">
                 {/* Background Gradient on Hover */}
                 <motion.div
-                  className={`absolute inset-0 bg-gradient-to-br ${service.bgColor} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
+                  className={`absolute inset-0 bg-linear-to-br ${service.bgColor} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
                 />
                 
                 <div className="relative z-10">
                   {/* Icon */}
                   <motion.div
-                    className={`w-16 h-16 bg-gradient-to-br ${service.color} rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}
+                    className={`w-16 h-16 bg-linear-to-br ${service.color} rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}
                     whileHover={{ rotate: [0, -10, 10, 0] }}
                     transition={{ duration: 0.5 }}
                   >
@@ -103,7 +103,7 @@ export default function ServicesSection() {
                   </motion.div>
 
                   {/* Content */}
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-600 transition-all">
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-linear-to-r from-gray-900 group-hover:to-gray-600 transition-all">
                     {service.title}
                   </h3>
                   <p className="text-gray-600 leading-relaxed mb-6">
@@ -113,7 +113,7 @@ export default function ServicesSection() {
                   {/* Learn More Link */}
                   <motion.a
                     href="#"
-                    className="inline-flex items-center gap-2 text-sm font-bold text-gray-900 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-600 group-hover:to-orange-600 transition-all"
+                    className="inline-flex items-center gap-2 text-sm font-bold text-gray-900 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-linear-to-r from-amber-600 group-hover:to-orange-600 transition-all"
                     whileHover={{ x: 5 }}
                   >
                     Learn More
@@ -122,7 +122,7 @@ export default function ServicesSection() {
                 </div>
 
                 {/* Decorative Corner */}
-                <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${service.color} opacity-5 rounded-bl-full`} />
+                <div className={`absolute top-0 right-0 w-32 h-32 bg-linear-to-br ${service.color} opacity-5 rounded-bl-full`} />
               </div>
             </motion.div>
           ))}
@@ -139,7 +139,7 @@ export default function ServicesSection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="px-8 py-4 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-2xl font-bold shadow-lg shadow-amber-500/30 hover:shadow-xl hover:shadow-amber-500/40 transition-all duration-300"
+            className="px-8 py-4 bg-linear-to-r from-amber-500 to-orange-500 text-white rounded-2xl font-bold shadow-lg shadow-amber-500/30 hover:shadow-xl hover:shadow-amber-500/40 transition-all duration-300"
           >
             Discover All Services
           </motion.button>

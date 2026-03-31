@@ -45,7 +45,7 @@ export default function Footer() {
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute -top-40 -right-40 w-96 h-96 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-full blur-3xl"
+          className="absolute -top-40 -right-40 w-96 h-96 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-full blur-3xl"
           animate={{
             scale: [1, 1.3, 1],
             x: [0, 50, 0],
@@ -54,7 +54,7 @@ export default function Footer() {
           transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
-          className="absolute -bottom-40 -left-40 w-96 h-96 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-full blur-3xl"
+          className="absolute -bottom-40 -left-40 w-96 h-96 bg-linear-to-br from-blue-500/20 to-cyan-500/20 rounded-full blur-3xl"
           animate={{
             scale: [1.3, 1, 1.3],
             x: [0, -50, 0],
@@ -80,7 +80,7 @@ export default function Footer() {
               whileHover={{ scale: 1.05 }}
             >
               <motion.div
-                className="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg shadow-amber-500/30"
+                className="w-12 h-12 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg shadow-amber-500/30"
                 animate={{ rotate: 360 }}
                 transition={{ duration: 30, repeat: Infinity, ease: 'linear' }}
               >
@@ -101,7 +101,7 @@ export default function Footer() {
                 className="flex items-center gap-3 text-gray-400 group cursor-pointer"
                 whileHover={{ x: 5 }}
               >
-                <div className="w-10 h-10 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-lg flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
+                <div className="w-10 h-10 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-lg flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
                   <Phone className="w-5 h-5 text-amber-500 group-hover:text-white transition-colors" />
                 </div>
                 <span className="font-medium">+1 (555) 123-4567</span>
@@ -110,7 +110,7 @@ export default function Footer() {
                 className="flex items-center gap-3 text-gray-400 group cursor-pointer"
                 whileHover={{ x: 5 }}
               >
-                <div className="w-10 h-10 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-lg flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
+                <div className="w-10 h-10 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-lg flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
                   <Mail className="w-5 h-5 text-amber-500 group-hover:text-white transition-colors" />
                 </div>
                 <span className="font-medium">hello@realty.com</span>
@@ -119,7 +119,7 @@ export default function Footer() {
                 className="flex items-center gap-3 text-gray-400 group cursor-pointer"
                 whileHover={{ x: 5 }}
               >
-                <div className="w-10 h-10 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-lg flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
+                <div className="w-10 h-10 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-lg flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
                   <MapPin className="w-5 h-5 text-amber-500 group-hover:text-white transition-colors" />
                 </div>
                 <span className="font-medium">Beverly Hills, CA</span>
@@ -158,7 +158,7 @@ export default function Footer() {
               <h3 className="text-lg font-bold mb-6 capitalize flex items-center gap-2">
                 {category}
                 <motion.div
-                  className="w-8 h-0.5 bg-gradient-to-r from-amber-500 to-orange-500 rounded-full"
+                  className="w-8 h-0.5 bg-linear-to-r from-amber-500 to-orange-500 rounded-full"
                   initial={{ width: 0 }}
                   whileInView={{ width: 32 }}
                   viewport={{ once: true }}
@@ -195,7 +195,7 @@ export default function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 rounded-3xl p-8 md:p-12 overflow-hidden"
+            className="relative bg-linear-to-r from-amber-500 via-orange-500 to-amber-500 rounded-3xl p-8 md:p-12 overflow-hidden"
           >
             {/* Animated background pattern */}
             <motion.div

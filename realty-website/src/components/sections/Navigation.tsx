@@ -31,7 +31,7 @@ export default function Navigation() {
     <>
       {/* Scroll Progress Bar */}
       <motion.div
-        className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 to-orange-500 z-[60] origin-left"
+        className="fixed top-0 left-0 right-0 h-1 bg-linear-to-r from-amber-500 to-orange-500 z-[60] origin-left"
         style={{ scaleX: scrollProgress }}
       />
 
@@ -78,7 +78,7 @@ export default function Navigation() {
               whileTap={{ scale: 0.95 }}
             >
               <motion.div 
-                className="w-11 h-11 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg shadow-amber-500/30"
+                className="w-11 h-11 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg shadow-amber-500/30"
                 whileHover={{ rotate: 360 }}
                 transition={{ duration: 0.5 }}
               >
@@ -108,11 +108,11 @@ export default function Navigation() {
                   {link.name}
                   {/* Underline animation */}
                   <motion.div
-                    className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-amber-500 to-orange-500 rounded-full group-hover:w-full transition-all duration-300"
+                    className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-linear-to-r from-amber-500 to-orange-500 rounded-full group-hover:w-full transition-all duration-300"
                   />
                   {/* Background on hover */}
                   <motion.div
-                    className="absolute inset-0 bg-gradient-to-r from-amber-500/10 to-orange-500/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                    className="absolute inset-0 bg-linear-to-r from-amber-500/10 to-orange-500/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                   />
                 </motion.a>
               ))}
@@ -142,10 +142,10 @@ export default function Navigation() {
                 transition={{ duration: 0.3, delay: 0.6 }}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-xl font-semibold text-sm shadow-lg shadow-amber-500/30 hover:shadow-xl hover:shadow-amber-500/40 transition-all duration-300 relative overflow-hidden group"
+                className="flex items-center gap-2 px-6 py-2.5 bg-linear-to-r from-amber-500 to-orange-500 text-white rounded-xl font-semibold text-sm shadow-lg shadow-amber-500/30 hover:shadow-xl hover:shadow-amber-500/40 transition-all duration-300 relative overflow-hidden group"
               >
                 <motion.div
-                  className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
+                  className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent"
                   initial={{ x: '-100%' }}
                   whileHover={{ x: '100%' }}
                   transition={{ duration: 0.5 }}
@@ -217,7 +217,7 @@ export default function Navigation() {
                 <div className="flex items-center justify-between mb-8">
                   <div className="flex items-center gap-3">
                     <motion.div 
-                      className="w-11 h-11 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg"
+                      className="w-11 h-11 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center shadow-lg"
                       animate={{ rotate: 360 }}
                       transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
                     >
@@ -244,7 +244,7 @@ export default function Navigation() {
                       transition={{ duration: 0.3, delay: index * 0.05 }}
                       onClick={() => setIsOpen(false)}
                       whileHover={{ x: 10 }}
-                      className="block px-4 py-3.5 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-amber-50 hover:to-orange-50 hover:text-amber-600 font-semibold transition-all duration-300"
+                      className="block px-4 py-3.5 rounded-xl text-gray-700 hover:bg-linear-to-r hover:from-amber-50 hover:to-orange-50 hover:text-amber-600 font-semibold transition-all duration-300"
                     >
                       {link.name}
                     </motion.a>
@@ -256,7 +256,7 @@ export default function Navigation() {
                     transition={{ duration: 0.3, delay: 0.2 }}
                     onClick={() => setIsOpen(false)}
                     whileHover={{ x: 10 }}
-                    className="block px-4 py-3.5 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-amber-50 hover:to-orange-50 hover:text-amber-600 font-semibold transition-all duration-300"
+                    className="block px-4 py-3.5 rounded-xl text-gray-700 hover:bg-linear-to-r hover:from-amber-50 hover:to-orange-50 hover:text-amber-600 font-semibold transition-all duration-300"
                   >
                     Join
                   </motion.a>
@@ -270,7 +270,7 @@ export default function Navigation() {
                     transition={{ duration: 0.3, delay: 0.3 }}
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    className="w-full flex items-center justify-center gap-2 px-6 py-4 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-xl font-bold shadow-lg shadow-amber-500/30"
+                    className="w-full flex items-center justify-center gap-2 px-6 py-4 bg-linear-to-r from-amber-500 to-orange-500 text-white rounded-xl font-bold shadow-lg shadow-amber-500/30"
                   >
                     <LogIn className="w-5 h-5" />
                     <span>Sign In</span>
@@ -286,13 +286,13 @@ export default function Navigation() {
                 >
                   <div className="space-y-4">
                     <div className="flex items-center gap-3 text-gray-600 p-3 rounded-xl hover:bg-gray-50 transition-colors">
-                      <div className="w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-lg flex items-center justify-center">
+                      <div className="w-10 h-10 bg-linear-to-br from-amber-500 to-orange-500 rounded-lg flex items-center justify-center">
                         <Phone className="w-5 h-5 text-white" />
                       </div>
                       <span className="font-medium">+1 (555) 123-4567</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600 p-3 rounded-xl hover:bg-gray-50 transition-colors">
-                      <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
+                      <div className="w-10 h-10 bg-linear-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
                         <Home className="w-5 h-5 text-white" />
                       </div>
                       <span className="font-medium">hello@realty.com</span>

@@ -29,7 +29,7 @@ export default function HeroSection() {
             backgroundImage: `url('https://images.unsplash.com/photo-1600596542815-27bfef402399?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')`
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/80" />
+        <div className="absolute inset-0 bg-linear-to-b from-black/80 via-black/60 to-black/80" />
       </div>
 
       {/* Animated gradient overlay */}
@@ -37,7 +37,7 @@ export default function HeroSection() {
         className="absolute inset-0 z-0"
         style={{ opacity }}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-amber-500/20 via-transparent to-orange-500/20" />
+        <div className="absolute inset-0 bg-linear-to-br from-amber-500/20 via-transparent to-orange-500/20" />
       </motion.div>
 
       {/* Animated background elements */}
@@ -76,7 +76,7 @@ export default function HeroSection() {
           }}
         />
         <motion.div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-r from-amber-500/10 to-orange-500/10 rounded-full blur-3xl gpu-accelerated"
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-linear-to-r from-amber-500/10 to-orange-500/10 rounded-full blur-3xl gpu-accelerated"
           animate={{
             scale: [1, 1.2, 1],
           }}
@@ -134,7 +134,7 @@ export default function HeroSection() {
             className="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-black text-white mb-2 leading-tight tracking-tight"
           >
             Find What
-            <span className="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-orange-500 drop-shadow-2xl">
+            <span className="block mt-2 text-transparent bg-clip-text bg-linear-to-r from-amber-300 via-amber-400 to-orange-500 drop-shadow-2xl">
               Moves You
             </span>
           </motion.h1>
@@ -170,7 +170,7 @@ export default function HeroSection() {
               {/* Buy/Rent toggle with sliding indicator */}
               <div className="relative flex gap-2 mb-5 p-1.5 bg-black/30 rounded-2xl max-w-xs mx-auto">
                 <motion.div
-                  className="absolute top-1.5 bottom-1.5 w-[calc(50%-6px)] bg-gradient-to-r from-amber-500 to-orange-500 rounded-xl shadow-lg"
+                  className="absolute top-1.5 bottom-1.5 w-[calc(50%-6px)] bg-linear-to-r from-amber-500 to-orange-500 rounded-xl shadow-lg"
                   initial={{ x: 0 }}
                   animate={{ x: searchType === 'buy' ? 0 : '100%' }}
                   transition={{ type: 'spring', stiffness: 300, damping: 30 }}
@@ -200,7 +200,7 @@ export default function HeroSection() {
                   whileHover={{ scale: 1.02 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <div className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center group-focus-within:scale-110 transition-transform">
+                  <div className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center group-focus-within:scale-110 transition-transform">
                     <MapPin className="w-5 h-5 text-amber-400" />
                   </div>
                   <input
@@ -214,7 +214,7 @@ export default function HeroSection() {
                   whileHover={{ scale: 1.02 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <div className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center group-focus-within:scale-110 transition-transform">
+                  <div className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center group-focus-within:scale-110 transition-transform">
                     <Home className="w-5 h-5 text-amber-400" />
                   </div>
                   <select className="w-full pl-14 pr-4 py-4 bg-white/95 rounded-2xl text-gray-800 font-medium focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 transition-all appearance-none cursor-pointer shadow-lg">
@@ -231,7 +231,7 @@ export default function HeroSection() {
                   whileHover={{ scale: 1.02 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <div className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center group-focus-within:scale-110 transition-transform">
+                  <div className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-linear-to-br from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center group-focus-within:scale-110 transition-transform">
                     <DollarSign className="w-5 h-5 text-amber-400" />
                   </div>
                   <select className="w-full pl-14 pr-4 py-4 bg-white/95 rounded-2xl text-gray-800 font-medium focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 transition-all appearance-none cursor-pointer shadow-lg">
@@ -245,10 +245,10 @@ export default function HeroSection() {
                 <motion.button
                   whileHover={{ scale: 1.05, boxShadow: '0 20px 40px rgba(245, 158, 11, 0.4)' }}
                   whileTap={{ scale: 0.95 }}
-                  className="flex items-center justify-center gap-2.5 px-6 py-4 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-2xl font-bold text-lg shadow-xl shadow-amber-500/30 transition-all duration-300 relative overflow-hidden group"
+                  className="flex items-center justify-center gap-2.5 px-6 py-4 bg-linear-to-r from-amber-500 via-orange-500 to-amber-500 text-white rounded-2xl font-bold text-lg shadow-xl shadow-amber-500/30 transition-all duration-300 relative overflow-hidden group"
                 >
                   <motion.div
-                    className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
+                    className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent"
                     initial={{ x: '-100%' }}
                     whileHover={{ x: '100%' }}
                     transition={{ duration: 0.5 }}
@@ -288,7 +288,7 @@ export default function HeroSection() {
                   whileInView={{ scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: 1.6 + index * 0.1, type: 'spring' }}
-                  className="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-br from-amber-400 to-orange-500 mb-2 group-hover:scale-110 transition-transform"
+                  className="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-linear-to-br from-amber-400 to-orange-500 mb-2 group-hover:scale-110 transition-transform"
                 >
                   <AnimatedNumber value={stat.value} suffix={stat.suffix} />
                 </motion.div>
@@ -314,7 +314,7 @@ export default function HeroSection() {
           className="w-7 h-12 border-2 border-white/40 rounded-full flex justify-center pt-3 backdrop-blur-sm bg-white/5"
         >
           <motion.div 
-            className="w-2 h-2 bg-gradient-to-r from-amber-400 to-orange-500 rounded-full"
+            className="w-2 h-2 bg-linear-to-r from-amber-400 to-orange-500 rounded-full"
             animate={{ scale: [1, 1.5, 1], opacity: [1, 0.5, 1] }}
             transition={{ duration: 1.5, repeat: Infinity }}
           />

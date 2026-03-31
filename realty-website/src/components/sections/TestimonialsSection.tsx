@@ -89,11 +89,11 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="py-24 bg-gradient-to-b from-gray-50 via-white to-gray-50 relative overflow-hidden">
+    <section className="py-24 bg-linear-to-b from-gray-50 via-white to-gray-50 relative overflow-hidden">
       {/* Background decorations */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-0 right-0 w-[600px] h-[600px] bg-gradient-to-br from-amber-100/50 to-orange-100/50 rounded-full blur-3xl"
+          className="absolute top-0 right-0 w-[600px] h-[600px] bg-linear-to-br from-amber-100/50 to-orange-100/50 rounded-full blur-3xl"
           animate={{
             scale: [1, 1.2, 1],
             x: [0, 50, 0],
@@ -102,7 +102,7 @@ export default function TestimonialsSection() {
           transition={{ duration: 15, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
-          className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gradient-to-br from-blue-100/50 to-cyan-100/50 rounded-full blur-3xl"
+          className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-linear-to-br from-blue-100/50 to-cyan-100/50 rounded-full blur-3xl"
           animate={{
             scale: [1.2, 1, 1.2],
             x: [0, -50, 0],
@@ -126,14 +126,14 @@ export default function TestimonialsSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 rounded-full text-sm font-bold mb-6 border border-amber-200"
           >
             <Quote className="w-4 h-4" />
             Testimonials
           </motion.div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
             What Our
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 bg-[length:200%_auto]"> Clients Say</span>
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 via-orange-600 to-amber-600 bg-size-[200%_auto]"> Clients Say</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Don't just take our word for it. Hear from our satisfied clients about their experience working with us.
@@ -230,7 +230,7 @@ export default function TestimonialsSection() {
                     whileTap={{ scale: 0.9 }}
                     className={`h-2.5 rounded-full transition-all duration-300 ${
                       index === currentIndex
-                        ? 'w-8 bg-gradient-to-r from-amber-500 to-orange-500'
+                        ? 'w-8 bg-linear-to-r from-amber-500 to-orange-500'
                         : 'w-2.5 bg-gray-300 hover:bg-gray-400'
                     }`}
                   />
@@ -272,7 +272,7 @@ export default function TestimonialsSection() {
               whileHover={{ scale: 1.05, y: -5 }}
               className="text-center p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100"
             >
-              <div className="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-600 mb-2">
+              <div className="text-4xl font-black text-transparent bg-clip-text bg-linear-to-r from-amber-600 to-orange-600 mb-2">
                 {stat.number}
               </div>
               <div className="text-gray-600 font-semibold text-sm">{stat.label}</div>

@@ -57,7 +57,7 @@ export default function MarketInsightsSection() {
           </motion.div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 mb-4">
             Stay Informed with
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-600"> Expert Analysis</span>
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-amber-600 to-orange-600"> Expert Analysis</span>
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Get the latest market reports, trends, and insights from our team of real estate experts.
@@ -78,7 +78,7 @@ export default function MarketInsightsSection() {
               className="market-insight-card group bg-white"
             >
               {/* Icon */}
-              <div className={`w-12 h-12 bg-gradient-to-br ${report.color} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
+              <div className={`w-12 h-12 bg-linear-to-br ${report.color} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
                 <report.icon className="w-6 h-6 text-white" />
               </div>
 

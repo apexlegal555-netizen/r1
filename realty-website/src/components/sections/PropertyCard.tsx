@@ -63,7 +63,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
 
         {/* Parallax overlay on hover */}
         <motion.div
-          className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+          className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent"
           initial={{ opacity: 0 }}
           animate={{ opacity: isHovered ? 1 : 0 }}
           transition={{ duration: 0.5 }}
@@ -90,7 +90,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
         {/* Badge with pulse animation */}
         {property.badge && (
           <motion.div 
-            className="absolute top-4 left-4 px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold rounded-full shadow-lg shadow-amber-500/40"
+            className="absolute top-4 left-4 px-4 py-2 bg-linear-to-r from-amber-500 to-orange-500 text-white text-xs font-bold rounded-full shadow-lg shadow-amber-500/40"
             animate={{ scale: [1, 1.05, 1] }}
             transition={{ duration: 2, repeat: Infinity }}
           >
@@ -173,7 +173,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
         
         <div className="relative">
           <div className="flex items-start justify-between mb-3">
-            <h3 className="text-xl font-bold text-gray-900 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-600 group-hover:to-orange-600 transition-all duration-300">
+            <h3 className="text-xl font-bold text-gray-900 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-linear-to-r group-hover:from-amber-600 group-hover:to-orange-600 transition-all duration-300">
               {property.title}
             </h3>
           </div>
@@ -192,7 +192,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
               className="flex items-center gap-2 flex-1"
               whileHover={{ scale: 1.05 }}
             >
-              <div className="w-10 h-10 bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
+              <div className="w-10 h-10 bg-linear-to-br from-amber-50 to-orange-50 rounded-xl flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
                 <Bed className="w-4 h-4 text-amber-600 group-hover:text-white transition-colors" />
               </div>
               <span className="text-sm font-semibold text-gray-700">{property.beds} Beds</span>
@@ -201,7 +201,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
               className="flex items-center gap-2 flex-1"
               whileHover={{ scale: 1.05 }}
             >
-              <div className="w-10 h-10 bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
+              <div className="w-10 h-10 bg-linear-to-br from-amber-50 to-orange-50 rounded-xl flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
                 <Bath className="w-4 h-4 text-amber-600 group-hover:text-white transition-colors" />
               </div>
               <span className="text-sm font-semibold text-gray-700">{property.baths} Baths</span>
@@ -210,7 +210,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
               className="flex items-center gap-2 flex-1"
               whileHover={{ scale: 1.05 }}
             >
-              <div className="w-10 h-10 bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
+              <div className="w-10 h-10 bg-linear-to-br from-amber-50 to-orange-50 rounded-xl flex items-center justify-center group-hover:from-amber-500 group-hover:to-orange-500 transition-all duration-300">
                 <Square className="w-4 h-4 text-amber-600 group-hover:text-white transition-colors" />
               </div>
               <span className="text-sm font-semibold text-gray-700">{property.sqft.toLocaleString()}</span>
@@ -224,7 +224,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <span className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-600">
+              <span className="text-2xl font-black text-transparent bg-clip-text bg-linear-to-r from-amber-600 to-orange-600">
                 {property.price}
               </span>
             </motion.div>
@@ -232,7 +232,7 @@ export default function PropertyCard({ property, index, onViewDetails }: Propert
               onClick={() => onViewDetails?.(property)}
               whileHover={{ scale: 1.05, boxShadow: '0 10px 30px rgba(245, 158, 11, 0.4)' }}
               whileTap={{ scale: 0.95 }}
-              className="px-6 py-3 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-xl font-bold text-sm shadow-lg shadow-amber-500/30 hover:shadow-xl hover:shadow-amber-500/40 transition-all duration-300 relative overflow-hidden group/btn flex items-center gap-2"
+              className="px-6 py-3 bg-linear-to-r from-amber-500 to-orange-500 text-white rounded-xl font-bold text-sm shadow-lg shadow-amber-500/30 hover:shadow-xl hover:shadow-amber-500/40 transition-all duration-300 relative overflow-hidden group/btn flex items-center gap-2"
             >
               <Eye className="w-4 h-4" />
               <span className="relative z-10">View Details</span>

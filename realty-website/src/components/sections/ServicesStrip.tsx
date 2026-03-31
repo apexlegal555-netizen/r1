@@ -44,7 +44,7 @@ export default function ServicesStrip() {
               className="service-category group"
             >
               {/* Icon */}
-              <div className="w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+              <div className="w-10 h-10 bg-linear-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                 <service.icon className="w-5 h-5 text-white" />
               </div>
 

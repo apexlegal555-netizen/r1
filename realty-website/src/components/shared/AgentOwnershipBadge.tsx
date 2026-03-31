@@ -21,9 +21,9 @@ export default function AgentOwnershipBadge({
   };
 
   const variantClasses = {
-    default: 'bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-lg shadow-amber-500/30',
+    default: 'bg-linear-to-r from-amber-500 to-orange-500 text-white shadow-lg shadow-amber-500/30',
     minimal: 'bg-gray-900 text-white',
-    gradient: 'bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 border border-amber-200',
+    gradient: 'bg-linear-to-r from-amber-100 to-orange-100 text-amber-800 border border-amber-200',
   };
 
   return (
